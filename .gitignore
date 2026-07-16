@@ -1,0 +1,21 @@
+# Virtual Environment
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Media & Static (Optional)
+media/
+staticfiles/
+
+# OS Files
+.DS_Store
+Thumbs.db
